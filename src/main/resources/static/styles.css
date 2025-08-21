@@ -1,0 +1,121 @@
+body {
+    background: linear-gradient(135deg, #0a0a0a, #1a1a2e);
+    color: #00ffcc;
+    font-family: 'Orbitron', sans-serif;
+    margin: 0;
+    padding: 20px;
+    overflow: auto;
+    animation: glow-bg 5s infinite alternate;
+}
+
+@keyframes glow-bg {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 100% 50%; }
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 2.5em;
+    text-shadow: 0 0 10px #00ffcc, 0 0 20px #00ffcc;
+}
+
+p {
+    font-size: 1.2em;
+    text-shadow: 0 0 5px #00ffcc;
+}
+
+.probabilities {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.prob-item {
+    text-align: center;
+    width: 60px;
+}
+
+.prob-item span {
+    display: block;
+    font-size: 1.5em;
+    text-shadow: 0 0 5px #00ffcc;
+}
+
+.prob-bar {
+    background: #333;
+    height: 5px;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 0 5px #00ffcc;
+}
+
+.prob-bar .fill {
+    height: 100%;
+    background: linear-gradient(to right, #00ffcc, #ff00cc);
+    transition: width 0.5s ease-in-out;
+    box-shadow: 0 0 10px #00ffcc;
+}
+
+.prob-value {
+    font-size: 0.8em;
+    color: #ff00cc;
+}
+
+#result-display {
+    margin-top: 20px;
+    font-size: 1.8em;
+    text-shadow: 0 0 10px #ff00cc, 0 0 20px #ff00cc;
+}
+
+main {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row-reverse;
+}
+
+.drawing-section, .neural-net-section {
+    border: 1px solid #00ffcc;
+    border-radius: 10px;
+    padding: 10px;
+    background: rgba(0, 0, 0, 0.5);
+    box-shadow: 0 0 20px #00ffcc;
+}
+
+#drawingCanvas {
+    background: black;
+    cursor: crosshair;
+    border-radius: 10px;
+}
+
+.buttons {
+    text-align: center;
+    margin-top: 10px;
+}
+
+button {
+    background: linear-gradient(#00ffcc, #ff00cc);
+    border: none;
+    color: #0a0a0a;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1em;
+    cursor: pointer;
+    text-shadow: 0 0 5px #0a0a0a;
+    box-shadow: 0 0 10px #00ffcc;
+    transition: transform 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+#neuralCanvas {
+    background: transparent;
+}
